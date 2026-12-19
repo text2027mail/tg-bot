@@ -1,0 +1,58 @@
+{
+  "date": "20261220",
+  "snapshots": [
+    {
+      "hour_24": 0,
+      "hour_label": "12 AM",
+      "last_updated": "2026-12-20 00:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 7934466.0,
+          "sold": 13193,
+          "shows": 280,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 141950.0,
+          "sold": 216,
+          "shows": 6,
+          "languages": [
+            "English"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 52620.0,
+          "sold": 178,
+          "shows": 4,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 7470.0,
+          "sold": 38,
+          "shows": 4,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "jilla": {
+          "name": "Jilla",
+          "gross": 1680.0,
+          "sold": 21,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        }
+      }
+    }
+  ]
+}
