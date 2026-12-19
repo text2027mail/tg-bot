@@ -3,7 +3,7 @@ name: BFilmy Telegram Bot
 on:
   schedule:
     # Every hour at :00 IST (GitHub Actions schedules always use UTC)
-    - cron: '10 * * * *'
+    - cron: '30 * * * *'
 
   workflow_dispatch:
     inputs:
