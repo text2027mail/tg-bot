@@ -226,37 +226,37 @@
   },
   "20261220:avengersdoomsday": {
     "message_id": 28,
-    "text_hash": "ba10a03c85cb2f07",
+    "text_hash": "d36a230c1d6935b4",
     "stats_sig": [
-      7934466.0,
-      13193,
-      280
+      8637337.0,
+      14565,
+      311
     ]
   },
   "20261220:dunepartthree": {
     "message_id": 29,
-    "text_hash": "574ac55db907226c",
+    "text_hash": "1c1451571969beb5",
     "stats_sig": [
-      141950.0,
-      216,
+      155850.0,
+      219,
       6
     ]
   },
   "20261220:eetha": {
     "message_id": 30,
-    "text_hash": "1ebe933ea45bfb65",
+    "text_hash": "f97b1cdc071c3461",
     "stats_sig": [
-      52620.0,
+      55650.0,
       178,
       4
     ]
   },
   "20261220:amba": {
     "message_id": 31,
-    "text_hash": "cef094088a1bb683",
+    "text_hash": "7a7433a290182707",
     "stats_sig": [
-      7470.0,
-      38,
+      5370.0,
+      24,
       4
     ]
   },
