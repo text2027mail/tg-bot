@@ -1,4 +1,4 @@
-name: BFilmy Telegram Bot
+name: Telegram Bot
 
 on:
   schedule:
