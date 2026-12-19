@@ -11,6 +11,7 @@
   "include_zero_delta_text": true,
   "header_emoji": "",
   "use_bold_header": true,
+  "skip_unchanged_updates": true,
   "only_languages": [],
   "ignored_titles": [],
   "manual_aliases": {}
