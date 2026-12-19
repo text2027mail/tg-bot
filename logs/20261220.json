@@ -159,6 +159,78 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-20 03:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 26950582.48,
+          "sold": 58342,
+          "shows": 881,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 1115956.26,
+          "sold": 1482,
+          "shows": 18,
+          "languages": [
+            "English"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 108586.4,
+          "sold": 757,
+          "shows": 9,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 70270.0,
+          "sold": 261,
+          "shows": 7,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 5370.0,
+          "sold": 24,
+          "shows": 4,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "hubballihunters": {
+          "name": "Hubballi Hunters",
+          "gross": 4700.0,
+          "sold": 18,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "jilla": {
+          "name": "Jilla",
+          "gross": 1680.0,
+          "sold": 21,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        }
+      }
     }
   ]
 }
