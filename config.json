@@ -1,0 +1,17 @@
+{
+  "source_url_template": "https://bfilmyapi.pages.dev/daily/data/{date}/finalsummary.json",
+  "timezone": "Asia/Kolkata",
+  "top_n_movies": 10,
+  "min_gross_inr": 500000,
+  "merge_sensitivity": "balanced",
+  "post_mode": "edit",
+  "message_layout": "per_movie",
+  "include_languages_line": true,
+  "include_shows_unit": true,
+  "include_zero_delta_text": true,
+  "header_emoji": "",
+  "use_bold_header": true,
+  "only_languages": [],
+  "ignored_titles": [],
+  "manual_aliases": {}
+}
