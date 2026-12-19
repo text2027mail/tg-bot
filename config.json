@@ -1,8 +1,8 @@
 {
   "source_url_template": "https://bfilmyapi.pages.dev/daily/data/{date}/finalsummary.json",
   "timezone": "Asia/Kolkata",
-  "top_n_movies": 10,
-  "min_gross_inr": 500000,
+  "top_n_movies": 20,
+  "min_gross_inr": 0,
   "merge_sensitivity": "balanced",
   "post_mode": "edit",
   "message_layout": "per_movie",
