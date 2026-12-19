@@ -226,19 +226,19 @@
   },
   "20261220:avengersdoomsday": {
     "message_id": 28,
-    "text_hash": "d36a230c1d6935b4",
+    "text_hash": "33af0a7fb61fcc55",
     "stats_sig": [
-      8637337.0,
-      14565,
-      311
+      10043189.0,
+      17277,
+      383
     ]
   },
   "20261220:dunepartthree": {
     "message_id": 29,
-    "text_hash": "1c1451571969beb5",
+    "text_hash": "c06c188842acb095",
     "stats_sig": [
-      155850.0,
-      219,
+      166430.0,
+      236,
       6
     ]
   },

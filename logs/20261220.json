@@ -106,6 +106,59 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 2,
+      "hour_label": "2 AM",
+      "last_updated": "2026-12-20 02:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 10043189.0,
+          "sold": 17277,
+          "shows": 383,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 166430.0,
+          "sold": 236,
+          "shows": 6,
+          "languages": [
+            "English"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 55650.0,
+          "sold": 178,
+          "shows": 4,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 5370.0,
+          "sold": 24,
+          "shows": 4,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "jilla": {
+          "name": "Jilla",
+          "gross": 1680.0,
+          "sold": 21,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        }
+      }
     }
   ]
 }
