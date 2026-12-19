@@ -1,9 +1,9 @@
-name: Telegram Bot
+name: BFilmy Telegram Bot
 
 on:
   schedule:
     # Every hour at :00 IST (GitHub Actions schedules always use UTC)
-    - cron: '30 * * * *'
+    - cron: '10 * * * *'
 
   workflow_dispatch:
     inputs:
@@ -13,6 +13,11 @@ on:
         default: ''
       dry_run:
         description: 'Preview messages in logs without sending to Telegram'
+        required: false
+        type: boolean
+        default: false
+      force:
+        description: 'Force update even if data/gross has not changed'
         required: false
         type: boolean
         default: false
@@ -54,6 +59,9 @@ jobs:
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             ARGS="$ARGS --dry-run"
           fi
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
           python bot.py $ARGS
 
       - name: Commit updated hourly logs and message state
@@ -69,4 +77,3 @@ jobs:
             git pull --rebase --autostash origin main || git pull --rebase --autostash
             git push
           fi
-          
