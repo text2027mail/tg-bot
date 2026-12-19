@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""
-Automatic BFilmy Box Office -> Telegram Channel Bot.
-Fetches https://bfilmyapi.pages.dev/daily/data/YYYYMMDD/finalsummary.json,
-merges languages, formats, punctuation variants, and single/double typos,
-tracks hourly snapshots in logs/YYYYMMDD.json, and posts or edits Telegram updates.
-
-Run locally:
-    python bot.py --dry-run
-    python bot.py --date 20261219 --dry-run
-"""
 
 from __future__ import annotations
 
