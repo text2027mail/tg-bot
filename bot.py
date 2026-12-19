@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -61,6 +62,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "include_zero_delta_text": True,
     "header_emoji": "",
     "use_bold_header": True,
+    "skip_unchanged_updates": True,
     "only_languages": [],
     "ignored_titles": [],
     "manual_aliases": {},
@@ -340,6 +342,40 @@ def save_daily_log(date_key: str, log_data: dict[str, Any]) -> None:
     path.write_text(json.dumps(log_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def snapshot_fingerprint(movies_map: dict[str, Any]) -> dict[str, list[Any]]:
+    """Build a comparable fingerprint ignoring timestamps and formatting."""
+    return {
+        mid: [round(float(m.get("gross", 0)), 2), int(m.get("sold", 0)), int(m.get("shows", 0))]
+        for mid, m in sorted(movies_map.items())
+    }
+
+
+def is_duplicate_snapshot(
+    log_data: dict[str, Any],
+    time_info: dict[str, Any],
+    merged_movies: list[dict[str, Any]],
+) -> tuple[bool, str]:
+    snapshots: list[dict[str, Any]] = log_data.get("snapshots", [])
+    if not snapshots:
+        return False, ""
+
+    raw_ts = (time_info.get("raw") or "").strip()
+    if raw_ts and any((s.get("last_updated") or "").strip() == raw_ts for s in snapshots):
+        return True, f"Feed timestamp '{raw_ts}' was already processed."
+
+    latest = snapshots[-1]
+    latest_fp = snapshot_fingerprint(latest.get("movies") or {})
+    current_map = {
+        m["id"]: {"gross": m["gross"], "sold": m["sold"], "shows": m["shows"]}
+        for m in merged_movies
+    }
+    current_fp = snapshot_fingerprint(current_map)
+    if current_fp == latest_fp:
+        return True, f"All movie gross/tickets/shows are identical to the {latest.get('hour_label', 'previous')} log."
+
+    return False, ""
+
+
 def update_daily_log(
     log_data: dict[str, Any],
     time_info: dict[str, Any],
@@ -463,6 +499,19 @@ def telegram_request(token: str, method: str, payload: dict[str, Any]) -> dict[s
     raise RuntimeError(f"Telegram {method} failed after retries.")
 
 
+def get_state_entry(state: dict[str, Any], state_key: str) -> dict[str, Any]:
+    raw = state.get(state_key)
+    if isinstance(raw, dict):
+        return raw
+    if isinstance(raw, int):
+        return {"message_id": raw}
+    return {}
+
+
+def text_sha256(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+
+
 def send_or_edit_message(
     token: str,
     chat_id: str,
@@ -470,9 +519,23 @@ def send_or_edit_message(
     state_key: str,
     state: dict[str, Any],
     post_mode: str,
-) -> None:
-    if post_mode == "edit" and state_key in state:
-        msg_id = state[state_key]
+    stats_sig: list[Any],
+    skip_unchanged: bool,
+    force: bool,
+) -> bool:
+    prev = get_state_entry(state, state_key)
+    msg_id = prev.get("message_id")
+    digest = text_sha256(text)
+
+    if skip_unchanged and not force and prev:
+        if prev.get("stats_sig") == stats_sig:
+            print(f"Skipped {state_key}: gross/tickets/shows unchanged since last post.")
+            return False
+        if prev.get("text_hash") == digest:
+            print(f"Skipped {state_key}: formatted message is identical to last post.")
+            return False
+
+    if post_mode == "edit" and msg_id:
         try:
             telegram_request(token, "editMessageText", {
                 "chat_id": chat_id,
@@ -481,13 +544,22 @@ def send_or_edit_message(
                 "parse_mode": "HTML",
                 "disable_web_page_preview": True,
             })
+            state[state_key] = {
+                "message_id": msg_id,
+                "text_hash": digest,
+                "stats_sig": stats_sig,
+            }
             print(f"Edited message {msg_id} for {state_key}")
-            return
+            return True
         except RuntimeError as err:
-            # Message is unchanged (no-op) or deleted (send a new one below).
             if "message is not modified" in str(err).lower():
+                state[state_key] = {
+                    "message_id": msg_id,
+                    "text_hash": digest,
+                    "stats_sig": stats_sig,
+                }
                 print(f"Unchanged message {msg_id} for {state_key}, skipping.")
-                return
+                return True
             print(f"Edit failed for {state_key} ({err}); posting a new message.")
 
     res = telegram_request(token, "sendMessage", {
@@ -498,8 +570,13 @@ def send_or_edit_message(
     })
     new_id = res.get("result", {}).get("message_id")
     if new_id:
-        state[state_key] = new_id
+        state[state_key] = {
+            "message_id": new_id,
+            "text_hash": digest,
+            "stats_sig": stats_sig,
+        }
     print(f"Sent new message {new_id} for {state_key}")
+    return True
 
 
 def main() -> int:
@@ -546,9 +623,16 @@ def main() -> int:
     )
     print(f"Merged {len(raw_movies)} raw entries into {len(merged)} unique movies.")
 
+    skip_unchanged = bool(config.get("skip_unchanged_updates", True))
     log_data = load_daily_log(date_key)
+
+    if skip_unchanged and not args.force:
+        is_dup, reason = is_duplicate_snapshot(log_data, time_info, merged)
+        if is_dup:
+            print(f"No new update: {reason} Skipping JSON save and Telegram post.")
+            return 0
+
     update_daily_log(log_data, time_info, merged)
-    save_daily_log(date_key, log_data)
 
     min_gross = float(config.get("min_gross_inr", 0))
     ignored = {make_slug(t) for t in config.get("ignored_titles", []) if make_slug(t)}
@@ -571,7 +655,7 @@ def main() -> int:
         return 0
 
     if args.dry_run:
-        print("\n--- DRY RUN OUTPUT ---")
+        print("\n--- DRY RUN OUTPUT (no logs saved, nothing posted) ---")
         if config.get("message_layout") == "single_digest":
             print(format_digest_message(selected, time_info, config))
         else:
@@ -586,25 +670,37 @@ def main() -> int:
         print("ERROR: TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID must be set in GitHub Secrets.", file=sys.stderr)
         return 1
 
+    save_daily_log(date_key, log_data)
+
     state = load_message_state()
     post_mode = config.get("post_mode", "edit")
+    state_changed = False
 
     # Prune old date keys older than 7 days to keep state file small.
     cutoff = (datetime.now(IST) - timedelta(days=7)).strftime("%Y%m%d")
-    state = {k: v for k, v in state.items() if k[:8] >= cutoff or not k[:8].isdigit()}
+    pruned_state = {k: v for k, v in state.items() if k[:8] >= cutoff or not k[:8].isdigit()}
+    if len(pruned_state) != len(state):
+        state = pruned_state
+        state_changed = True
 
     if config.get("message_layout") == "single_digest":
         text = format_digest_message(selected, time_info, config)
         state_key = f"{date_key}:digest"
-        send_or_edit_message(token, chat_id, text, state_key, state, post_mode)
+        digest_sig = [[m["id"], round(m["gross"], 2), m["sold"], m["shows"]] for m in selected]
+        if send_or_edit_message(token, chat_id, text, state_key, state, post_mode, digest_sig, skip_unchanged, args.force):
+            state_changed = True
     else:
         for movie in selected:
             text = format_movie_message(movie, log_data, time_info, config)
             state_key = f"{date_key}:{movie['id']}"
-            send_or_edit_message(token, chat_id, text, state_key, state, post_mode)
-            time.sleep(1.1)
+            movie_sig = [round(movie["gross"], 2), movie["sold"], movie["shows"]]
+            sent = send_or_edit_message(token, chat_id, text, state_key, state, post_mode, movie_sig, skip_unchanged, args.force)
+            if sent:
+                state_changed = True
+                time.sleep(1.1)
 
-    save_message_state(state)
+    if state_changed:
+        save_message_state(state)
     print("Done!")
     return 0
 
