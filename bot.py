@@ -1,4 +1,14 @@
 #!/usr/bin/env python3
+"""
+Automatic BFilmy Box Office -> Telegram Channel Bot.
+Fetches https://bfilmyapi.pages.dev/daily/data/YYYYMMDD/finalsummary.json,
+merges languages, formats, punctuation variants, and single/double typos,
+tracks hourly snapshots in logs/YYYYMMDD.json, and posts or edits Telegram updates.
+
+Run locally:
+    python bot.py --dry-run
+    python bot.py --date 20261219 --dry-run
+"""
 
 from __future__ import annotations
 
@@ -52,8 +62,8 @@ LANGUAGE_NORMALIZATION = {
 DEFAULT_CONFIG: dict[str, Any] = {
     "source_url_template": "https://bfilmyapi.pages.dev/daily/data/{date}/finalsummary.json",
     "timezone": "Asia/Kolkata",
-    "top_n_movies": 10,
-    "min_gross_inr": 500000,
+    "top_n_movies": 20,
+    "min_gross_inr": 0,
     "merge_sensitivity": "balanced",
     "post_mode": "edit",
     "message_layout": "per_movie",
@@ -690,7 +700,23 @@ def main() -> int:
         if send_or_edit_message(token, chat_id, text, state_key, state, post_mode, digest_sig, skip_unchanged, args.force):
             state_changed = True
     else:
-        for movie in selected:
+        selected_ids = {m["id"] for m in selected}
+        movies_to_update = list(selected)
+
+        # In edit mode, also keep any movie already posted earlier today updated
+        # even if it slips slightly outside the Top N later in the day.
+        if post_mode == "edit":
+            prefix = f"{date_key}:"
+            already_posted_ids = {
+                k[len(prefix):]
+                for k in state
+                if k.startswith(prefix) and k[len(prefix):] != "digest"
+            }
+            for m in merged:
+                if m["id"] in already_posted_ids and m["id"] not in selected_ids and m["id"] not in ignored:
+                    movies_to_update.append(m)
+
+        for movie in movies_to_update:
             text = format_movie_message(movie, log_data, time_info, config)
             state_key = f"{date_key}:{movie['id']}"
             movie_sig = [round(movie["gross"], 2), movie["sold"], movie["shows"]]
