@@ -532,10 +532,10 @@
   },
   "20261221:avengersdoomsday": {
     "message_id": 64,
-    "text_hash": "6442380e4579ba89",
+    "text_hash": "649c66da9d6e2ef2",
     "stats_sig": [
-      162772.0,
-      343,
+      164332.0,
+      354,
       16
     ]
   },
@@ -550,19 +550,19 @@
   },
   "20261221:doraemoncastleoftheunderseadevil": {
     "message_id": 66,
-    "text_hash": "90ee56ef77878f0e",
+    "text_hash": "09f0d4077b4879e9",
     "stats_sig": [
-      3400.0,
-      17,
+      0.0,
+      0,
       1
     ]
   },
   "20261221:amba": {
     "message_id": 67,
-    "text_hash": "5c57757a4e062e15",
+    "text_hash": "b66cc1039bd1d03c",
     "stats_sig": [
-      0.0,
-      0,
+      2400.0,
+      8,
       1
     ]
   }
