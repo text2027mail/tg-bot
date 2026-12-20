@@ -132,6 +132,50 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-21 03:28 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 395451.0,
+          "sold": 1187,
+          "shows": 34,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 29800.0,
+          "sold": 116,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 2400.0,
+          "sold": 8,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
