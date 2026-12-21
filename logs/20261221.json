@@ -176,6 +176,215 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 5,
+      "hour_label": "5 AM",
+      "last_updated": "2026-12-21 05:06 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 3880223.23,
+          "sold": 14014,
+          "shows": 477,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 243465.0,
+          "sold": 804,
+          "shows": 22,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 162980.15,
+          "sold": 1718,
+          "shows": 41,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "pyaar": {
+          "name": "Pyaar",
+          "gross": 94000.0,
+          "sold": 940,
+          "shows": 2,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 75960.0,
+          "sold": 321,
+          "shows": 30,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 49753.0,
+          "sold": 552,
+          "shows": 7,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "ravenn": {
+          "name": "Ravenn",
+          "gross": 43400.0,
+          "sold": 434,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "mrbhaarath": {
+          "name": "Mr. Bhaarath",
+          "gross": 33176.6,
+          "sold": 189,
+          "shows": 8,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "maatrubhumimaywarrestinpeace": {
+          "name": "Maatrubhumi: May War Rest In Peace",
+          "gross": 13282.0,
+          "sold": 70,
+          "shows": 6,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "aliasrukmini": {
+          "name": "Alias Rukmini",
+          "gross": 9492.0,
+          "sold": 104,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "makkalkaavalan": {
+          "name": "Makkal Kaavalan",
+          "gross": 6650.0,
+          "sold": 55,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 6500.0,
+          "sold": 16,
+          "shows": 5,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 4650.0,
+          "sold": 27,
+          "shows": 5,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan: Beyond the Shadows",
+          "gross": 1925.0,
+          "sold": 19,
+          "shows": 4,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "arivu": {
+          "name": "Arivu",
+          "gross": 1800.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 1650.0,
+          "sold": 10,
+          "shows": 3,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "606": {
+          "name": "606",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "kingofsalangpur": {
+          "name": "King of Salangpur",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "ranabaali": {
+          "name": "Ranabaali",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "udtateer": {
+          "name": "Udta Teer",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "vrushakarma": {
+          "name": "Vrushakarma",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        }
+      }
     }
   ]
 }
