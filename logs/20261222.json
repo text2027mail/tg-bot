@@ -1,0 +1,22 @@
+{
+  "date": "20261222",
+  "snapshots": [
+    {
+      "hour_24": 0,
+      "hour_label": "12 AM",
+      "last_updated": "2026-12-22 00:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 40768.0,
+          "sold": 77,
+          "shows": 2,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -853,5 +853,14 @@
       3790,
       57
     ]
+  },
+  "20261222:avengersdoomsday": {
+    "message_id": 100,
+    "text_hash": "8ab902e3989a4ca2",
+    "stats_sig": [
+      40768.0,
+      77,
+      2
+    ]
   }
 }
