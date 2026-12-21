@@ -532,20 +532,20 @@
   },
   "20261221:avengersdoomsday": {
     "message_id": 64,
-    "text_hash": "af9310e28192e6a0",
+    "text_hash": "72438079cf128cd2",
     "stats_sig": [
-      3880223.23,
-      14014,
-      477
+      4993334.13,
+      17236,
+      626
     ]
   },
   "20261221:eetha": {
     "message_id": 65,
-    "text_hash": "82199f6bf217eacf",
+    "text_hash": "1cc0bb57cbef2451",
     "stats_sig": [
-      75960.0,
-      321,
-      30
+      82054.0,
+      365,
+      36
     ]
   },
   "20261221:doraemoncastleoftheunderseadevil": {
@@ -559,29 +559,29 @@
   },
   "20261221:amba": {
     "message_id": 67,
-    "text_hash": "fb5e2a8a2e3f98aa",
+    "text_hash": "f955d7d6c97c2bd3",
     "stats_sig": [
       4650.0,
       27,
-      5
+      6
     ]
   },
   "20261221:dunepartthree": {
     "message_id": 68,
-    "text_hash": "ac9a8f1b47433beb",
+    "text_hash": "43c1a33a441bcf05",
     "stats_sig": [
-      243465.0,
-      804,
-      22
+      391909.0,
+      1207,
+      28
     ]
   },
   "20261221:lovebite": {
     "message_id": 69,
-    "text_hash": "d2e2b55ee173377a",
+    "text_hash": "589abb6d7fc57d48",
     "stats_sig": [
-      162980.15,
-      1718,
-      41
+      163780.15,
+      1722,
+      42
     ]
   },
   "20261221:pyaar": {
@@ -622,11 +622,11 @@
   },
   "20261221:maatrubhumimaywarrestinpeace": {
     "message_id": 74,
-    "text_hash": "4cd4f619bbab931d",
+    "text_hash": "274f1262bfa5f746",
     "stats_sig": [
-      13282.0,
-      70,
-      6
+      10782.0,
+      63,
+      7
     ]
   },
   "20261221:aliasrukmini": {
@@ -676,11 +676,11 @@
   },
   "20261221:ramayana": {
     "message_id": 80,
-    "text_hash": "35c2e1048690bd9f",
+    "text_hash": "3e6d072ff01fe8b3",
     "stats_sig": [
-      1650.0,
-      10,
-      3
+      2400.0,
+      13,
+      5
     ]
   },
   "20261221:606": {
@@ -704,6 +704,24 @@
   "20261221:ranabaali": {
     "message_id": 83,
     "text_hash": "ec557c02841d1d5a",
+    "stats_sig": [
+      0.0,
+      0,
+      1
+    ]
+  },
+  "20261221:hubballihunters": {
+    "message_id": 84,
+    "text_hash": "dc26324764d359fe",
+    "stats_sig": [
+      4660.0,
+      19,
+      1
+    ]
+  },
+  "20261221:dune": {
+    "message_id": 85,
+    "text_hash": "a842047e005dbdd5",
     "stats_sig": [
       0.0,
       0,
