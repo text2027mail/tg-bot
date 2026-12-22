@@ -52,6 +52,32 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-23 03:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 200380.0,
+          "sold": 644,
+          "shows": 12,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 3000.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
     }
   ]
 }
