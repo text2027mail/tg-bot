@@ -1060,5 +1060,23 @@
       2476,
       103
     ]
+  },
+  "20261223:avengersdoomsday": {
+    "message_id": 123,
+    "text_hash": "9c31ada544014fc3",
+    "stats_sig": [
+      49502.0,
+      95,
+      3
+    ]
+  },
+  "20261223:amba": {
+    "message_id": 124,
+    "text_hash": "0afe4a72f1481359",
+    "stats_sig": [
+      3000.0,
+      12,
+      1
+    ]
   }
 }

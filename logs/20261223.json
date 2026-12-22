@@ -1,0 +1,31 @@
+{
+  "date": "20261223",
+  "snapshots": [
+    {
+      "hour_24": 1,
+      "hour_label": "1 AM",
+      "last_updated": "2026-12-23 00:32 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 49502.0,
+          "sold": 95,
+          "shows": 3,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 3000.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
+    }
+  ]
+}
