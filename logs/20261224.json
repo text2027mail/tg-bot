@@ -17,6 +17,32 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 2,
+      "hour_label": "2 AM",
+      "last_updated": "2026-12-24 01:30 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 25050.0,
+          "sold": 32,
+          "shows": 3,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 20100.0,
+          "sold": 67,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        }
+      }
     }
   ]
 }
