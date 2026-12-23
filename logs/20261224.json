@@ -21,25 +21,34 @@
     {
       "hour_24": 2,
       "hour_label": "2 AM",
-      "last_updated": "2026-12-24 01:30 IST",
+      "last_updated": "2026-12-24 02:29 IST",
       "movies": {
-        "avengersdoomsday": {
-          "name": "Avengers: Doomsday",
-          "gross": 25050.0,
-          "sold": 32,
+        "dada": {
+          "name": "Dada",
+          "gross": 9394520.0,
+          "sold": 21630,
+          "shows": 120,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 283740.0,
+          "sold": 1168,
           "shows": 3,
           "languages": [
-            "English",
             "Hindi"
           ]
         },
-        "dada": {
-          "name": "Dada",
-          "gross": 20100.0,
-          "sold": 67,
-          "shows": 1,
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 144658.0,
+          "sold": 453,
+          "shows": 5,
           "languages": [
-            "Telugu"
+            "English",
+            "Hindi"
           ]
         }
       }

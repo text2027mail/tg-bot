@@ -1378,20 +1378,29 @@
   },
   "20261224:avengersdoomsday": {
     "message_id": 158,
-    "text_hash": "3040ddff036530a1",
+    "text_hash": "c230bfc15cde6b35",
     "stats_sig": [
-      25050.0,
-      32,
-      3
+      144658.0,
+      453,
+      5
     ]
   },
   "20261224:dada": {
     "message_id": 159,
-    "text_hash": "01693deb3f787c56",
+    "text_hash": "33e721c2d9726c9d",
     "stats_sig": [
-      20100.0,
-      67,
-      1
+      9394520.0,
+      21630,
+      120
+    ]
+  },
+  "20261224:king": {
+    "message_id": 160,
+    "text_hash": "4f4e94abc4247408",
+    "stats_sig": [
+      283740.0,
+      1168,
+      3
     ]
   }
 }
