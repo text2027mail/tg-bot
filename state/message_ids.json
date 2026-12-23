@@ -1378,29 +1378,47 @@
   },
   "20261224:avengersdoomsday": {
     "message_id": 158,
-    "text_hash": "c230bfc15cde6b35",
+    "text_hash": "c8edad9ff23a4a81",
     "stats_sig": [
-      144658.0,
-      453,
-      5
+      328358.0,
+      905,
+      47
     ]
   },
   "20261224:dada": {
     "message_id": 159,
-    "text_hash": "33e721c2d9726c9d",
+    "text_hash": "71bf435422740eac",
     "stats_sig": [
-      9394520.0,
-      21630,
-      120
+      14152835.0,
+      36782,
+      192
     ]
   },
   "20261224:king": {
     "message_id": 160,
-    "text_hash": "4f4e94abc4247408",
+    "text_hash": "79b23ed732419634",
     "stats_sig": [
-      283740.0,
-      1168,
-      3
+      11034391.81,
+      28207,
+      412
+    ]
+  },
+  "20261224:dunepartthree": {
+    "message_id": 161,
+    "text_hash": "e7eade5743868bf1",
+    "stats_sig": [
+      39620.0,
+      71,
+      2
+    ]
+  },
+  "20261224:ramayana": {
+    "message_id": 162,
+    "text_hash": "e414d95b5c931afd",
+    "stats_sig": [
+      0.0,
+      0,
+      1
     ]
   }
 }

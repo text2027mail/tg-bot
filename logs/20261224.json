@@ -52,6 +52,60 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-24 03:29 IST",
+      "movies": {
+        "dada": {
+          "name": "Dada",
+          "gross": 14152835.0,
+          "sold": 36782,
+          "shows": 192,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 11034391.81,
+          "sold": 28207,
+          "shows": 412,
+          "languages": [
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 328358.0,
+          "sold": 905,
+          "shows": 47,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 39620.0,
+          "sold": 71,
+          "shows": 2,
+          "languages": [
+            "English"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Malayalam"
+          ]
+        }
+      }
     }
   ]
 }
