@@ -1375,5 +1375,14 @@
       3342,
       62
     ]
+  },
+  "20261224:avengersdoomsday": {
+    "message_id": 158,
+    "text_hash": "91bdbaa59035219c",
+    "stats_sig": [
+      25050.0,
+      32,
+      2
+    ]
   }
 }
