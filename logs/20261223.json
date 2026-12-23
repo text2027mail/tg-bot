@@ -78,6 +78,224 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 4,
+      "hour_label": "4 AM",
+      "last_updated": "2026-12-23 04:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 1394278.45,
+          "sold": 6631,
+          "shows": 176,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 253980.72,
+          "sold": 2659,
+          "shows": 43,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "pyaar": {
+          "name": "Pyaar",
+          "gross": 175920.0,
+          "sold": 1630,
+          "shows": 3,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 125191.0,
+          "sold": 330,
+          "shows": 6,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 80853.0,
+          "sold": 676,
+          "shows": 7,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 60734.0,
+          "sold": 342,
+          "shows": 14,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "ravenn": {
+          "name": "Ravenn",
+          "gross": 43400.0,
+          "sold": 434,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "arivu": {
+          "name": "Arivu",
+          "gross": 29010.0,
+          "sold": 260,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "maatrubhumimaywarrestinpeace": {
+          "name": "Maatrubhumi: May War Rest In Peace",
+          "gross": 16799.0,
+          "sold": 97,
+          "shows": 2,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "makkalkaavalan": {
+          "name": "Makkal Kaavalan",
+          "gross": 16010.0,
+          "sold": 133,
+          "shows": 4,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "aliasrukmini": {
+          "name": "Alias Rukmini",
+          "gross": 9492.0,
+          "sold": 104,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "gunmaasterg9": {
+          "name": "Gunmaaster G9",
+          "gross": 6730.0,
+          "sold": 56,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "mrbhaarath": {
+          "name": "Mr. Bhaarath",
+          "gross": 4657.9,
+          "sold": 32,
+          "shows": 6,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 3000.0,
+          "sold": 12,
+          "shows": 2,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "screenplay": {
+          "name": "Screenplay",
+          "gross": 2400.0,
+          "sold": 24,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "train": {
+          "name": "Train",
+          "gross": 1620.0,
+          "sold": 27,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan: Beyond the Shadows",
+          "gross": 1200.0,
+          "sold": 12,
+          "shows": 3,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 900.0,
+          "sold": 2,
+          "shows": 3,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "vrushakarma": {
+          "name": "Vrushakarma",
+          "gross": 885.0,
+          "sold": 3,
+          "shows": 4,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "606": {
+          "name": "606",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "hubballihunters": {
+          "name": "Hubballi Hunters",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "rajinithejailer2": {
+          "name": "Rajini: The Jailer 2",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
