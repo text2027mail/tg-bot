@@ -307,6 +307,235 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 5,
+      "hour_label": "5 AM",
+      "last_updated": "2026-12-24 05:29 IST",
+      "movies": {
+        "dada": {
+          "name": "Dada",
+          "gross": 31097750.0,
+          "sold": 99033,
+          "shows": 484,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 29306216.15,
+          "sold": 88828,
+          "shows": 1734,
+          "languages": [
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 13392992.76,
+          "sold": 76461,
+          "shows": 413,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 2765238.78,
+          "sold": 9345,
+          "shows": 409,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 351987.0,
+          "sold": 2822,
+          "shows": 49,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 349176.72,
+          "sold": 924,
+          "shows": 17,
+          "languages": [
+            "English"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 192930.5,
+          "sold": 1507,
+          "shows": 27,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna from Mexico",
+          "gross": 118650.0,
+          "sold": 1127,
+          "shows": 6,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 65679.2,
+          "sold": 888,
+          "shows": 14,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ravenn": {
+          "name": "Ravenn",
+          "gross": 43400.0,
+          "sold": 434,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 27837.0,
+          "sold": 110,
+          "shows": 16,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 15750.0,
+          "sold": 21,
+          "shows": 1,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 15550.0,
+          "sold": 70,
+          "shows": 4,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "makkalkaavalan": {
+          "name": "Makkal Kaavalan",
+          "gross": 9360.0,
+          "sold": 78,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 7204.0,
+          "sold": 36,
+          "shows": 3,
+          "languages": [
+            "Hindi",
+            "Malayalam"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan: Beyond the Shadows",
+          "gross": 5060.0,
+          "sold": 41,
+          "shows": 2,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "screenplay": {
+          "name": "Screenplay",
+          "gross": 2400.0,
+          "sold": 24,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "hubballihunters": {
+          "name": "Hubballi Hunters",
+          "gross": 1560.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "train": {
+          "name": "Train",
+          "gross": 1500.0,
+          "sold": 25,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "mrbhaarath": {
+          "name": "Mr. Bhaarath",
+          "gross": 400.0,
+          "sold": 4,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "kasiexpress": {
+          "name": "Kasi Express",
+          "gross": 260.0,
+          "sold": 2,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 4,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "lankagada": {
+          "name": "Lanka Gada",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Odia"
+          ]
+        },
+        "maatrubhumimaywarrestinpeace": {
+          "name": "MaatruBhumi: May War Rest in Peace",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
