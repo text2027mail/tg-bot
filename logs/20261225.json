@@ -53,6 +53,59 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 2,
+      "hour_label": "2 AM",
+      "last_updated": "2026-12-25 01:30 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 546644.0,
+          "sold": 1278,
+          "shows": 27,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 166220.0,
+          "sold": 825,
+          "shows": 7,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 72130.0,
+          "sold": 171,
+          "shows": 8,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 12070.0,
+          "sold": 31,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
