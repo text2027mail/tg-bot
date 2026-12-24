@@ -1654,5 +1654,50 @@
       2472,
       64
     ]
+  },
+  "20261225:king": {
+    "message_id": 189,
+    "text_hash": "20aa36e3b16116ee",
+    "stats_sig": [
+      436817.0,
+      1034,
+      27
+    ]
+  },
+  "20261225:athimanoharam": {
+    "message_id": 190,
+    "text_hash": "2b379554cf751707",
+    "stats_sig": [
+      161740.0,
+      803,
+      7
+    ]
+  },
+  "20261225:avengersdoomsday": {
+    "message_id": 191,
+    "text_hash": "05ffacb71b169f86",
+    "stats_sig": [
+      67840.0,
+      157,
+      7
+    ]
+  },
+  "20261225:dunepartthree": {
+    "message_id": 192,
+    "text_hash": "4ebdf75db675fe40",
+    "stats_sig": [
+      12230.0,
+      30,
+      1
+    ]
+  },
+  "20261225:doraemoncastleoftheunderseadevil": {
+    "message_id": 193,
+    "text_hash": "3ecb12abf5d1c554",
+    "stats_sig": [
+      2831.0,
+      19,
+      1
+    ]
   }
 }
