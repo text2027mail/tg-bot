@@ -168,6 +168,96 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 4,
+      "hour_label": "4 AM",
+      "last_updated": "2026-12-25 03:30 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 2719026.44,
+          "sold": 7223,
+          "shows": 290,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 665488.74,
+          "sold": 1972,
+          "shows": 56,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 272240.0,
+          "sold": 1768,
+          "shows": 5,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 219190.0,
+          "sold": 1089,
+          "shows": 11,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 139750.7,
+          "sold": 823,
+          "shows": 5,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 98940.0,
+          "sold": 220,
+          "shows": 3,
+          "languages": [
+            "English"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 7857.65,
+          "sold": 75,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 1280.0,
+          "sold": 5,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
