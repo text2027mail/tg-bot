@@ -442,6 +442,209 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 6,
+      "hour_label": "6 AM",
+      "last_updated": "2026-12-25 05:31 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 10452385.91,
+          "sold": 34378,
+          "shows": 1387,
+          "languages": [
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 4898999.85,
+          "sold": 15821,
+          "shows": 415,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 3111439.24,
+          "sold": 14625,
+          "shows": 156,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 1310821.0,
+          "sold": 8306,
+          "shows": 52,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 645214.0,
+          "sold": 1509,
+          "shows": 20,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 578601.49,
+          "sold": 4271,
+          "shows": 54,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 343957.0,
+          "sold": 1643,
+          "shows": 42,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 309722.9,
+          "sold": 2260,
+          "shows": 39,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 263819.15,
+          "sold": 2121,
+          "shows": 47,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna from Mexico",
+          "gross": 123460.0,
+          "sold": 1160,
+          "shows": 7,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 77844.65,
+          "sold": 998,
+          "shows": 18,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 42641.0,
+          "sold": 153,
+          "shows": 19,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 36619.0,
+          "sold": 239,
+          "shows": 2,
+          "languages": [
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 11000.0,
+          "sold": 49,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 10681.0,
+          "sold": 75,
+          "shows": 5,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "renduaakasalu": {
+          "name": "Rendu Aakasalu",
+          "gross": 6077.0,
+          "sold": 29,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "avira": {
+          "name": "Avira",
+          "gross": 4273.85,
+          "sold": 31,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan: Beyond the Shadows",
+          "gross": 2430.0,
+          "sold": 24,
+          "shows": 2,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "abeer": {
+          "name": "Abeer",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Marathi"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "lankagada": {
+          "name": "Lanka Gada",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Odia"
+          ]
+        }
+      }
     }
   ]
 }
