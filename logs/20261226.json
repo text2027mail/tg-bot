@@ -124,6 +124,114 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-26 03:29 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 1121588.82,
+          "sold": 3089,
+          "shows": 172,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 491592.54,
+          "sold": 1626,
+          "shows": 52,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 246031.95,
+          "sold": 1513,
+          "shows": 9,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 178595.0,
+          "sold": 1010,
+          "shows": 11,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 66550.0,
+          "sold": 141,
+          "shows": 2,
+          "languages": [
+            "English"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 9940.05,
+          "sold": 90,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 4579.2,
+          "sold": 39,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 1630.5,
+          "sold": 30,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 360.0,
+          "sold": 2,
+          "shows": 2,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
