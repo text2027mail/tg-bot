@@ -66,13 +66,13 @@
     {
       "hour_24": 2,
       "hour_label": "2 AM",
-      "last_updated": "2026-12-26 01:30 IST",
+      "last_updated": "2026-12-26 02:29 IST",
       "movies": {
         "king": {
           "name": "King",
-          "gross": 325528.0,
-          "sold": 868,
-          "shows": 26,
+          "gross": 373494.0,
+          "sold": 1052,
+          "shows": 30,
           "languages": [
             "Hindi"
           ]
@@ -88,8 +88,8 @@
         },
         "avengersdoomsday": {
           "name": "Avengers: Doomsday",
-          "gross": 78410.0,
-          "sold": 274,
+          "gross": 79370.0,
+          "sold": 283,
           "shows": 11,
           "languages": [
             "English",
@@ -98,8 +98,8 @@
         },
         "dunepartthree": {
           "name": "Dune: Part Three",
-          "gross": 12110.0,
-          "sold": 29,
+          "gross": 16510.0,
+          "sold": 41,
           "shows": 1,
           "languages": [
             "English"
