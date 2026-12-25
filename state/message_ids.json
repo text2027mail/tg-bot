@@ -1918,47 +1918,47 @@
   },
   "20261226:king": {
     "message_id": 218,
-    "text_hash": "c8939edb5dda03af",
+    "text_hash": "acd5d8f9b0b1fcf5",
     "stats_sig": [
-      1121588.82,
-      3089,
-      172
+      3490695.65,
+      13010,
+      637
     ]
   },
   "20261226:athimanoharam": {
     "message_id": 219,
-    "text_hash": "676d10eb0091d9fd",
+    "text_hash": "2682a36cc805017f",
     "stats_sig": [
-      178595.0,
-      1010,
-      11
+      906169.93,
+      5267,
+      72
     ]
   },
   "20261226:avengersdoomsday": {
     "message_id": 220,
-    "text_hash": "963e5dd19fa8acae",
+    "text_hash": "66ba87bf27311cd7",
     "stats_sig": [
-      491592.54,
-      1626,
-      52
+      2394142.41,
+      8731,
+      235
     ]
   },
   "20261226:dunepartthree": {
     "message_id": 221,
-    "text_hash": "e5bb5710b5d1a702",
+    "text_hash": "0cceaeaba28f279e",
     "stats_sig": [
-      66550.0,
-      141,
-      2
+      177030.0,
+      401,
+      6
     ]
   },
   "20261226:amba": {
     "message_id": 222,
-    "text_hash": "e56fc30cb241d685",
+    "text_hash": "edfb2e7a693f11bd",
     "stats_sig": [
       0.0,
       0,
-      1
+      2
     ]
   },
   "20261226:doraemoncastleoftheunderseadevil": {
@@ -1972,47 +1972,137 @@
   },
   "20261226:iranduvaanam": {
     "message_id": 224,
-    "text_hash": "4bdf0bc72e810793",
+    "text_hash": "ea72fb3e73c6082a",
     "stats_sig": [
-      246031.95,
-      1513,
-      9
+      1118789.77,
+      7595,
+      70
     ]
   },
   "20261226:lovebite": {
     "message_id": 225,
-    "text_hash": "53c26c12e66d1cd8",
+    "text_hash": "deb21533ff5bdd1a",
     "stats_sig": [
-      9940.05,
-      90,
-      2
+      266735.55,
+      2018,
+      37
     ]
   },
   "20261226:thagappan": {
     "message_id": 226,
-    "text_hash": "4635b2acef664b08",
+    "text_hash": "0f053ca94573682b",
     "stats_sig": [
-      4579.2,
-      39,
-      2
+      303194.45,
+      2267,
+      51
     ]
   },
   "20261226:moonwalk": {
     "message_id": 227,
-    "text_hash": "9df555a72b3e8864",
+    "text_hash": "2cf9ce4474d81f3c",
     "stats_sig": [
-      1630.5,
-      30,
-      1
+      76707.85,
+      1016,
+      21
     ]
   },
   "20261226:eetha": {
     "message_id": 228,
-    "text_hash": "b35587a59afe2a4d",
+    "text_hash": "03dcc54a242f1b2d",
     "stats_sig": [
-      360.0,
-      2,
+      14655.0,
+      59,
+      7
+    ]
+  },
+  "20261226:reality": {
+    "message_id": 229,
+    "text_hash": "26289578abe1619d",
+    "stats_sig": [
+      324415.0,
+      2148,
+      17
+    ]
+  },
+  "20261226:annafrommexico": {
+    "message_id": 230,
+    "text_hash": "1ba3d4becdf27494",
+    "stats_sig": [
+      155150.0,
+      1510,
+      6
+    ]
+  },
+  "20261226:dada": {
+    "message_id": 231,
+    "text_hash": "2557e41a32a1cb27",
+    "stats_sig": [
+      103683.0,
+      663,
+      22
+    ]
+  },
+  "20261226:idupukayitham": {
+    "message_id": 232,
+    "text_hash": "f36002a799c03468",
+    "stats_sig": [
+      19000.0,
+      86,
+      3
+    ]
+  },
+  "20261226:sanjog": {
+    "message_id": 233,
+    "text_hash": "0f0230cc661c58fe",
+    "stats_sig": [
+      15750.0,
+      21,
+      1
+    ]
+  },
+  "20261226:ramayana": {
+    "message_id": 234,
+    "text_hash": "2f6794d0f7c06925",
+    "stats_sig": [
+      9180.0,
+      153,
+      1
+    ]
+  },
+  "20261226:avira": {
+    "message_id": 235,
+    "text_hash": "16d2edd3f9e4ccbc",
+    "stats_sig": [
+      3490.0,
+      25,
+      1
+    ]
+  },
+  "20261226:renduaakasalu": {
+    "message_id": 236,
+    "text_hash": "e1a65ac6b44e3cbf",
+    "stats_sig": [
+      2596.0,
+      12,
       2
+    ]
+  },
+  "20261226:mayanbeyondtheshadows": {
+    "message_id": 237,
+    "text_hash": "74d23fc2bb01c666",
+    "stats_sig": [
+      2120.0,
+      21,
+      2
+    ]
+  },
+  "20261226:mrbhaarath": {
+    "message_id": 238,
+    "text_hash": "c88319918bff586a",
+    "stats_sig": [
+      570.0,
+      3,
+      1
     ]
   }
 }
