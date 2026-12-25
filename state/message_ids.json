@@ -1918,37 +1918,37 @@
   },
   "20261226:king": {
     "message_id": 218,
-    "text_hash": "930c52618d4dfa0a",
+    "text_hash": "b8e77c961abba687",
     "stats_sig": [
-      254362.0,
-      680,
+      325528.0,
+      868,
       26
     ]
   },
   "20261226:athimanoharam": {
     "message_id": 219,
-    "text_hash": "1df7b32f8ed6786f",
+    "text_hash": "2b4adee11effa997",
     "stats_sig": [
-      122510.0,
-      742,
+      125270.0,
+      760,
       6
     ]
   },
   "20261226:avengersdoomsday": {
     "message_id": 220,
-    "text_hash": "37605bb06b912164",
+    "text_hash": "28123c25a73fc8f3",
     "stats_sig": [
-      45290.0,
-      139,
-      10
+      78410.0,
+      274,
+      11
     ]
   },
   "20261226:dunepartthree": {
     "message_id": 221,
-    "text_hash": "2a00046fa382b5e4",
+    "text_hash": "188a7f2f577a54a5",
     "stats_sig": [
-      11680.0,
-      28,
+      12110.0,
+      29,
       1
     ]
   },
