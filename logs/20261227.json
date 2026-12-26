@@ -1,0 +1,49 @@
+{
+  "date": "20261227",
+  "snapshots": [
+    {
+      "hour_24": 1,
+      "hour_label": "1 AM",
+      "last_updated": "2026-12-27 00:30 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 210352.0,
+          "sold": 546,
+          "shows": 19,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 72500.0,
+          "sold": 435,
+          "shows": 4,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 33780.0,
+          "sold": 96,
+          "shows": 7,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 2500.0,
+          "sold": 17,
+          "shows": 3,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
+    }
+  ]
+}
