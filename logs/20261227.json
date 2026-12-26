@@ -88,6 +88,104 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 4,
+      "hour_label": "4 AM",
+      "last_updated": "2026-12-27 03:30 IST",
+      "movies": {
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 1560393.75,
+          "sold": 9521,
+          "shows": 41,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 1031004.0,
+          "sold": 2936,
+          "shows": 150,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 504216.94,
+          "sold": 1538,
+          "shows": 51,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 114720.0,
+          "sold": 644,
+          "shows": 7,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 54440.0,
+          "sold": 108,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 51050.0,
+          "sold": 262,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 9727.6,
+          "sold": 98,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 2510.95,
+          "sold": 20,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 1750.0,
+          "sold": 12,
+          "shows": 3,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
