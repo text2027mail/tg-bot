@@ -433,6 +433,217 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 6,
+      "hour_label": "6 AM",
+      "last_updated": "2026-12-26 05:30 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 5835975.56,
+          "sold": 20803,
+          "shows": 1096,
+          "languages": [
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 4115181.26,
+          "sold": 13737,
+          "shows": 390,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 2105383.8,
+          "sold": 10270,
+          "shows": 149,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 1413285.0,
+          "sold": 9157,
+          "shows": 80,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 659050.0,
+          "sold": 1458,
+          "shows": 18,
+          "languages": [
+            "English"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 434725.0,
+          "sold": 2571,
+          "shows": 28,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 317323.9,
+          "sold": 2396,
+          "shows": 55,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 272999.6,
+          "sold": 2088,
+          "shows": 40,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna from Mexico",
+          "gross": 157690.0,
+          "sold": 1520,
+          "shows": 7,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 116523.0,
+          "sold": 713,
+          "shows": 29,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 78232.6,
+          "sold": 1025,
+          "shows": 22,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 57962.0,
+          "sold": 285,
+          "shows": 22,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 40708.0,
+          "sold": 305,
+          "shows": 2,
+          "languages": [
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 19000.0,
+          "sold": 86,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 15750.0,
+          "sold": 21,
+          "shows": 1,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 15183.0,
+          "sold": 140,
+          "shows": 11,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "avira": {
+          "name": "Avira",
+          "gross": 3490.0,
+          "sold": 25,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "renduaakasalu": {
+          "name": "Rendu Aakasalu",
+          "gross": 2596.0,
+          "sold": 12,
+          "shows": 2,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan: Beyond the Shadows",
+          "gross": 2120.0,
+          "sold": 21,
+          "shows": 2,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "mrbhaarath": {
+          "name": "Mr. Bhaarath",
+          "gross": 570.0,
+          "sold": 3,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "lankagada": {
+          "name": "Lanka Gada",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Odia"
+          ]
+        }
+      }
     }
   ]
 }
