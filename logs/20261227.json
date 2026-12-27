@@ -190,33 +190,33 @@
     {
       "hour_24": 5,
       "hour_label": "5 AM",
-      "last_updated": "2026-12-27 04:30 IST",
+      "last_updated": "2026-12-27 05:29 IST",
       "movies": {
-        "iranduvaanam": {
-          "name": "Irandu Vaanam",
-          "gross": 4582643.34,
-          "sold": 29828,
-          "shows": 162,
-          "languages": [
-            "Tamil"
-          ]
-        },
         "king": {
           "name": "King",
-          "gross": 3746781.01,
-          "sold": 13770,
-          "shows": 571,
+          "gross": 6697542.35,
+          "sold": 24071,
+          "shows": 987,
           "languages": [
             "Hindi",
             "Tamil",
             "Telugu"
           ]
         },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 6219881.85,
+          "sold": 38057,
+          "shows": 212,
+          "languages": [
+            "Tamil"
+          ]
+        },
         "avengersdoomsday": {
           "name": "Avengers: Doomsday",
-          "gross": 2504269.96,
-          "sold": 8610,
-          "shows": 223,
+          "gross": 4550562.57,
+          "sold": 14481,
+          "shows": 377,
           "languages": [
             "English",
             "Hindi",
@@ -226,83 +226,111 @@
         },
         "athimanoharam": {
           "name": "Athimanoharam",
-          "gross": 829368.36,
-          "sold": 4922,
-          "shows": 70,
+          "gross": 1762406.24,
+          "sold": 8997,
+          "shows": 142,
           "languages": [
             "Malayalam"
           ]
         },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 781640.0,
+          "sold": 1710,
+          "shows": 19,
+          "languages": [
+            "English"
+          ]
+        },
         "reality": {
           "name": "Reality",
-          "gross": 630483.0,
-          "sold": 3924,
-          "shows": 26,
+          "gross": 776743.0,
+          "sold": 4482,
+          "shows": 37,
           "languages": [
             "Telugu"
           ]
         },
         "lovebite": {
           "name": "Love Bite",
-          "gross": 354125.2,
-          "sold": 2738,
-          "shows": 40,
+          "gross": 370428.76,
+          "sold": 2855,
+          "shows": 43,
           "languages": [
             "Tamil"
           ]
         },
         "thagappan": {
           "name": "Thagappan",
-          "gross": 253843.3,
-          "sold": 2051,
-          "shows": 44,
+          "gross": 271298.03,
+          "sold": 2184,
+          "shows": 48,
           "languages": [
             "Tamil"
-          ]
-        },
-        "dunepartthree": {
-          "name": "Dune: Part Three",
-          "gross": 217150.0,
-          "sold": 489,
-          "shows": 6,
-          "languages": [
-            "English"
-          ]
-        },
-        "annafrommexico": {
-          "name": "Anna from Mexico",
-          "gross": 150620.0,
-          "sold": 1484,
-          "shows": 5,
-          "languages": [
-            "Kannada"
-          ]
-        },
-        "dada": {
-          "name": "Dada",
-          "gross": 148179.68,
-          "sold": 829,
-          "shows": 22,
-          "languages": [
-            "Telugu"
           ]
         },
         "renduaakashalu": {
           "name": "Rendu Aakashalu",
-          "gross": 130154.0,
-          "sold": 996,
-          "shows": 4,
+          "gross": 171754.0,
+          "sold": 1337,
+          "shows": 6,
           "languages": [
             "Telugu"
           ]
         },
+        "dada": {
+          "name": "Dada",
+          "gross": 153929.68,
+          "sold": 848,
+          "shows": 24,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna from Mexico",
+          "gross": 152780.0,
+          "sold": 1493,
+          "shows": 6,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 113985.0,
+          "sold": 468,
+          "shows": 31,
+          "languages": [
+            "Hindi"
+          ]
+        },
         "moonwalk": {
           "name": "Moonwalk",
-          "gross": 65857.45,
-          "sold": 930,
-          "shows": 14,
+          "gross": 71267.7,
+          "sold": 970,
+          "shows": 15,
           "languages": [
             "Tamil"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 48278.0,
+          "sold": 351,
+          "shows": 3,
+          "languages": [
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 29488.0,
+          "sold": 194,
+          "shows": 16,
+          "languages": [
+            "Gujarati"
           ]
         },
         "sanjog": {
@@ -321,33 +349,6 @@
           "shows": 3,
           "languages": [
             "Telugu"
-          ]
-        },
-        "ramayana": {
-          "name": "Ramayana",
-          "gross": 10320.0,
-          "sold": 172,
-          "shows": 1,
-          "languages": [
-            "Tamil"
-          ]
-        },
-        "eetha": {
-          "name": "Eetha",
-          "gross": 10248.0,
-          "sold": 58,
-          "shows": 10,
-          "languages": [
-            "Hindi"
-          ]
-        },
-        "amba": {
-          "name": "Amba",
-          "gross": 4050.0,
-          "sold": 20,
-          "shows": 5,
-          "languages": [
-            "Gujarati"
           ]
         },
         "avira": {
