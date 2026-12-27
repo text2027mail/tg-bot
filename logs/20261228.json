@@ -105,6 +105,41 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2026-12-28 03:29 IST",
+      "movies": {
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 147479.0,
+          "sold": 879,
+          "shows": 8,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 36767.0,
+          "sold": 123,
+          "shows": 9,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 21051.0,
+          "sold": 59,
+          "shows": 6,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        }
+      }
     }
   ]
 }
