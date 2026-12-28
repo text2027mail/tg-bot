@@ -6517,6 +6517,806 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 16,
+      "hour_label": "4 PM",
+      "last_updated": "2026-12-28 16:23 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 97346411.32,
+          "sold": 379176,
+          "shows": 10588,
+          "languages": [
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 60175900.44,
+          "sold": 359890,
+          "shows": 1984,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 50719115.18,
+          "sold": 167072,
+          "shows": 4803,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 20758449.56,
+          "sold": 117353,
+          "shows": 1437,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 19613875.88,
+          "sold": 125291,
+          "shows": 1331,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 11174770.33,
+          "sold": 48446,
+          "shows": 1289,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 10401104.56,
+          "sold": 26545,
+          "shows": 432,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 10145392.01,
+          "sold": 77342,
+          "shows": 1449,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "renduaakashalu": {
+          "name": "Rendu Aakashalu",
+          "gross": 6437839.0,
+          "sold": 37605,
+          "shows": 454,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 6027310.42,
+          "sold": 40804,
+          "shows": 598,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 4339741.11,
+          "sold": 33904,
+          "shows": 710,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 3979538.42,
+          "sold": 22343,
+          "shows": 966,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna From Mexico",
+          "gross": 3209876.0,
+          "sold": 19892,
+          "shows": 399,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 3004310.5,
+          "sold": 24553,
+          "shows": 416,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "sadhakbamakhyapa": {
+          "name": "Sadhak Bamakhyapa",
+          "gross": 1683192.0,
+          "sold": 10262,
+          "shows": 127,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 1074400.36,
+          "sold": 8854,
+          "shows": 200,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 1053009.7,
+          "sold": 4715,
+          "shows": 74,
+          "languages": [
+            "Hindi",
+            "Kannada",
+            "Malayalam",
+            "Tamil"
+          ]
+        },
+        "hubballihunters": {
+          "name": "Hubballi Hunters",
+          "gross": 950006.0,
+          "sold": 5254,
+          "shows": 142,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "bikeambulancedada": {
+          "name": "Bike Ambulance Dada",
+          "gross": 748739.0,
+          "sold": 3783,
+          "shows": 127,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "familywala": {
+          "name": "Familywala",
+          "gross": 454029.0,
+          "sold": 2587,
+          "shows": 68,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "mayanbeyondtheshadows": {
+          "name": "Mayan - Beyond The Shadows",
+          "gross": 328270.85,
+          "sold": 2019,
+          "shows": 115,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "vrushakarma": {
+          "name": "Vrushakarma",
+          "gross": 253680.0,
+          "sold": 1913,
+          "shows": 31,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "yehpremmolliya": {
+          "name": "Yeh Prem Mol Liya",
+          "gross": 136620.0,
+          "sold": 284,
+          "shows": 7,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "mrbhaarath": {
+          "name": "Mr Bhaarath",
+          "gross": 128923.0,
+          "sold": 818,
+          "shows": 16,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "jagamecchidamaga": {
+          "name": "Jaga Mecchida Maga",
+          "gross": 72240.0,
+          "sold": 588,
+          "shows": 5,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "makkalkaavalan": {
+          "name": "Makkal Kaavalan",
+          "gross": 68540.65,
+          "sold": 437,
+          "shows": 9,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "omoperationmole": {
+          "name": "O.M Operation Mole",
+          "gross": 55540.0,
+          "sold": 877,
+          "shows": 8,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "premadaoorali": {
+          "name": "Premada Oorali",
+          "gross": 51780.0,
+          "sold": 430,
+          "shows": 2,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 47850.0,
+          "sold": 150,
+          "shows": 13,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "goat": {
+          "name": "G.O.A.T",
+          "gross": 31800.0,
+          "sold": 318,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "youcanseeeverything": {
+          "name": "You Can See Everything",
+          "gross": 30528.0,
+          "sold": 109,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "samudramanthana": {
+          "name": "Samudra Manthana",
+          "gross": 22880.0,
+          "sold": 91,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "gursheedmohamadsingh": {
+          "name": "Gursheed Mohamad Singh",
+          "gross": 21910.0,
+          "sold": 144,
+          "shows": 2,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "premnisantakukadi": {
+          "name": "Prem Ni Santakukadi",
+          "gross": 18750.0,
+          "sold": 125,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "toystory5": {
+          "name": "Toy Story 5",
+          "gross": 18600.0,
+          "sold": 186,
+          "shows": 2,
+          "languages": [
+            "English"
+          ]
+        },
+        "tholipremakatha": {
+          "name": "Tholi Prema Katha",
+          "gross": 16890.0,
+          "sold": 208,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "pabbar": {
+          "name": "Pabbar",
+          "gross": 16840.0,
+          "sold": 72,
+          "shows": 3,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "arivu": {
+          "name": "Arivu",
+          "gross": 9634.7,
+          "sold": 82,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "mrmrsrajahuli": {
+          "name": "Mr & Mrs Rajahuli",
+          "gross": 8200.0,
+          "sold": 82,
+          "shows": 2,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "jockey42": {
+          "name": "Jockey 42",
+          "gross": 8000.0,
+          "sold": 37,
+          "shows": 2,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "vinnaithaandivaruvaayaa": {
+          "name": "Vinnaithaandi Varuvaayaa",
+          "gross": 7955.32,
+          "sold": 57,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "kasiexpress": {
+          "name": "Kasi Express",
+          "gross": 7520.0,
+          "sold": 47,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "aadianant": {
+          "name": "Aadi Anant",
+          "gross": 7463.0,
+          "sold": 20,
+          "shows": 6,
+          "languages": [
+            "Marathi"
+          ]
+        },
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 7191.0,
+          "sold": 69,
+          "shows": 4,
+          "languages": [
+            "Hindi",
+            "Telugu"
+          ]
+        },
+        "avira": {
+          "name": "Avira",
+          "gross": 6667.75,
+          "sold": 64,
+          "shows": 6,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "navutumbaolleyavaru": {
+          "name": "Navu Tumba Olleyavaru",
+          "gross": 6320.0,
+          "sold": 40,
+          "shows": 8,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "veppachalanam": {
+          "name": "Veppachalanam",
+          "gross": 6000.0,
+          "sold": 60,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "dilwaledulhanialejayenge": {
+          "name": "Dilwale Dulhania Le Jayenge",
+          "gross": 5380.0,
+          "sold": 128,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "bohurupithegoldendaku": {
+          "name": "Bohurupi: The Golden Daku",
+          "gross": 4950.0,
+          "sold": 165,
+          "shows": 3,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "kabaddi5": {
+          "name": "Kabaddi 5",
+          "gross": 4850.0,
+          "sold": 26,
+          "shows": 4,
+          "languages": [
+            "Nepali"
+          ]
+        },
+        "maatrubhumimaywarrestinpeace": {
+          "name": "MaatruBhumi: May War Rest in Peace",
+          "gross": 4790.0,
+          "sold": 16,
+          "shows": 14,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "komlaroderdine": {
+          "name": "Komla Roder Dine",
+          "gross": 4470.0,
+          "sold": 149,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "verity": {
+          "name": "Verity",
+          "gross": 4000.0,
+          "sold": 8,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "gunmaasterg9": {
+          "name": "Gunmaaster G9",
+          "gross": 3980.0,
+          "sold": 24,
+          "shows": 4,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "kingofsalangpur": {
+          "name": "King of Salangpur",
+          "gross": 3409.0,
+          "sold": 31,
+          "shows": 12,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "marriageparty": {
+          "name": "Marriage Party",
+          "gross": 3040.0,
+          "sold": 18,
+          "shows": 7,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "kudimagan": {
+          "name": "Kudimagan",
+          "gross": 2400.0,
+          "sold": 24,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "deard": {
+          "name": "Dear D",
+          "gross": 2100.0,
+          "sold": 70,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "laaj": {
+          "name": "Laaj",
+          "gross": 1500.0,
+          "sold": 10,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "thecalcuttafiles": {
+          "name": "The Calcutta Files",
+          "gross": 1290.0,
+          "sold": 25,
+          "shows": 2,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "kabhikhushikabhiegham": {
+          "name": "Kabhi Khushi Kabhie Gham",
+          "gross": 1260.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "minusone": {
+          "name": "Minus One",
+          "gross": 900.0,
+          "sold": 5,
+          "shows": 1,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "bokshi": {
+          "name": "Bokshi",
+          "gross": 850.0,
+          "sold": 5,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "lostinfearthehouseofdeadtombofpharaoh17d": {
+          "name": "Lost in Fear, The House of Dead, Tomb of Pharaoh 1 (7D)",
+          "gross": 750.0,
+          "sold": 3,
+          "shows": 6,
+          "languages": [
+            "English"
+          ]
+        },
+        "adventureofjetcat7dcombo": {
+          "name": "Adventure of Jetcat 7D - Combo",
+          "gross": 600.0,
+          "sold": 3,
+          "shows": 18,
+          "languages": [
+            "English 7D"
+          ]
+        },
+        "rollercoaster7dcombo": {
+          "name": "Roller Coaster 7D - Combo",
+          "gross": 600.0,
+          "sold": 3,
+          "shows": 18,
+          "languages": [
+            "English 7D"
+          ]
+        },
+        "adventureoficeberg7dcombo": {
+          "name": "Adventure of Iceberg 7D - Combo",
+          "gross": 350.0,
+          "sold": 2,
+          "shows": 18,
+          "languages": [
+            "English 7D"
+          ]
+        },
+        "misskaalikamissing": {
+          "name": "Miss Kaalika Missing",
+          "gross": 315.0,
+          "sold": 3,
+          "shows": 1,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "train": {
+          "name": "Train",
+          "gross": 181.0,
+          "sold": 2,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "jilla": {
+          "name": "Jilla",
+          "gross": 121.0,
+          "sold": 2,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ragasiyapolice115": {
+          "name": "Ragasiya Police 115",
+          "gross": 80.0,
+          "sold": 1,
+          "shows": 3,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "aalordisha": {
+          "name": "Aalor Disha",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "angikar": {
+          "name": "Angikar",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "border2": {
+          "name": "Border 2",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 3,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "canyoncoasterterrificdinosaursadventureofjetcat7d": {
+          "name": "Canyon Coaster+Terrific Dinosaurs+Adventure of Jet Cat (7D)",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 7,
+          "languages": [
+            "English"
+          ]
+        },
+        "chaaljeevilaiye": {
+          "name": "Chaal Jeevi Laiye",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        },
+        "cult": {
+          "name": "Cult",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "desu7": {
+          "name": "DeSu7",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "kahidenamayahoge": {
+          "name": "Kahi Dena Maya Hoge",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 2,
+          "languages": [
+            "Chhattisgarhi"
+          ]
+        },
+        "kalyani": {
+          "name": "Kalyani",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 4,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "kingbengali": {
+          "name": "King (Bengali)",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "navadurga": {
+          "name": "Navadurga",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bengali"
+          ]
+        },
+        "prehistoricadventure7dscaryhousepolarrollercoaster7d": {
+          "name": "Prehistoric Adventure 7D, Scary House, Polar Roller Coaster (7D)",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 6,
+          "languages": [
+            "English"
+          ]
+        },
+        "prehistoricadventure": {
+          "name": "Prehistoric Adventure",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 6,
+          "languages": [
+            "English 7D"
+          ]
+        },
+        "sautelasapoot": {
+          "name": "Sautela Sapoot",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Bhojpuri"
+          ]
+        },
+        "templerun": {
+          "name": "Temple Run",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 6,
+          "languages": [
+            "English 7D"
+          ]
+        },
+        "thehouseofdead7d": {
+          "name": "The House of Dead (7D)",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 6,
+          "languages": [
+            "English"
+          ]
+        }
+      }
     }
   ]
 }
