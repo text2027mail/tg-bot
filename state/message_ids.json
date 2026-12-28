@@ -1792,20 +1792,29 @@
   },
   "20261229:king": {
     "message_id": 299,
-    "text_hash": "6524515ee08daacc",
+    "text_hash": "0fdbc6fbb28c4f6f",
     "stats_sig": [
-      22650.0,
-      87,
-      3
+      24147.0,
+      98,
+      5
     ]
   },
   "20261229:avengersdoomsday": {
     "message_id": 300,
-    "text_hash": "f292a974f4b4c42a",
+    "text_hash": "58434a248723433d",
     "stats_sig": [
-      3500.0,
-      10,
-      1
+      8607.0,
+      33,
+      4
+    ]
+  },
+  "20261229:iranduvaanam": {
+    "message_id": 301,
+    "text_hash": "9ab8d37c0478de1a",
+    "stats_sig": [
+      296635.84,
+      1599,
+      15
     ]
   }
 }
