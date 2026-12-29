@@ -1792,29 +1792,29 @@
   },
   "20261229:king": {
     "message_id": 299,
-    "text_hash": "741e419364790b74",
+    "text_hash": "2b419701eeabcbd2",
     "stats_sig": [
-      590915.4,
-      3541,
-      105
+      1105193.4,
+      5847,
+      275
     ]
   },
   "20261229:avengersdoomsday": {
     "message_id": 300,
-    "text_hash": "7c7b993967277572",
+    "text_hash": "f7aae584488f4254",
     "stats_sig": [
-      192942.44,
-      858,
-      42
+      624797.44,
+      2191,
+      112
     ]
   },
   "20261229:iranduvaanam": {
     "message_id": 301,
-    "text_hash": "ef077e7b16c76ff2",
+    "text_hash": "edb95b767ce09714",
     "stats_sig": [
-      1778924.17,
-      12091,
-      99
+      2373681.15,
+      15533,
+      149
     ]
   },
   "20261229:lovebite": {
@@ -1846,38 +1846,38 @@
   },
   "20261229:reality": {
     "message_id": 305,
-    "text_hash": "c830c318d7f59b0e",
+    "text_hash": "a1156b95c2cd9066",
     "stats_sig": [
-      116139.0,
-      836,
-      14
+      120487.0,
+      861,
+      16
     ]
   },
   "20261229:dada": {
     "message_id": 306,
-    "text_hash": "0d9896fe444fbb12",
+    "text_hash": "7e7515e890dd3f97",
     "stats_sig": [
-      67575.0,
-      564,
-      12
+      68171.0,
+      568,
+      13
     ]
   },
   "20261229:athimanoharam": {
     "message_id": 307,
-    "text_hash": "97be445c30b6b745",
+    "text_hash": "1819aab2e0e76b6d",
     "stats_sig": [
-      50279.48,
-      321,
-      17
+      59712.48,
+      360,
+      22
     ]
   },
   "20261229:dunepartthree": {
     "message_id": 308,
-    "text_hash": "9cce204d4c86dbf3",
+    "text_hash": "76b88902ad696413",
     "stats_sig": [
-      39600.0,
-      125,
-      1
+      178636.0,
+      717,
+      6
     ]
   },
   "20261229:renduaakasalu": {
@@ -1927,20 +1927,20 @@
   },
   "20261229:amba": {
     "message_id": 314,
-    "text_hash": "ee796d0ec6898e9d",
+    "text_hash": "13fb6a9c205b083b",
     "stats_sig": [
-      0.0,
-      0,
-      1
+      11514.0,
+      92,
+      5
     ]
   },
   "20261229:eetha": {
     "message_id": 315,
-    "text_hash": "22806e562ad8af58",
+    "text_hash": "23b788ffd1dd8dd0",
     "stats_sig": [
-      0.0,
-      0,
-      1
+      26789.0,
+      194,
+      17
     ]
   }
 }
