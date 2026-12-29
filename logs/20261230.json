@@ -1,0 +1,30 @@
+{
+  "date": "20261230",
+  "snapshots": [
+    {
+      "hour_24": 1,
+      "hour_label": "1 AM",
+      "last_updated": "2026-12-30 00:30 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 4200.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 2090.0,
+          "sold": 5,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        }
+      }
+    }
+  ]
+}
