@@ -68,6 +68,58 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 4,
+      "hour_label": "4 AM",
+      "last_updated": "2026-12-31 03:31 IST",
+      "movies": {
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 224340.73,
+          "sold": 1263,
+          "shows": 15,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "kabali": {
+          "name": "Kabali",
+          "gross": 69720.0,
+          "sold": 498,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 4240.0,
+          "sold": 12,
+          "shows": 2,
+          "languages": [
+            "English"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 3150.0,
+          "sold": 7,
+          "shows": 2,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 400.0,
+          "sold": 8,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        }
+      }
     }
   ]
 }

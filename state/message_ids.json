@@ -1774,20 +1774,20 @@
   },
   "20261231:avengersdoomsday": {
     "message_id": 356,
-    "text_hash": "bc55c047fe70ff96",
+    "text_hash": "cc33bd98e7af6119",
     "stats_sig": [
       4240.0,
       12,
-      1
+      2
     ]
   },
   "20261231:king": {
     "message_id": 357,
-    "text_hash": "0985b70da2101b6c",
+    "text_hash": "ff97ae0e9bfaa467",
     "stats_sig": [
       3150.0,
       7,
-      1
+      2
     ]
   },
   "20261231:reality": {
@@ -1797,6 +1797,24 @@
       400.0,
       8,
       3
+    ]
+  },
+  "20261231:iranduvaanam": {
+    "message_id": 359,
+    "text_hash": "f335a02b21cbb954",
+    "stats_sig": [
+      224340.73,
+      1263,
+      15
+    ]
+  },
+  "20261231:kabali": {
+    "message_id": 360,
+    "text_hash": "b4102b5fa61154f3",
+    "stats_sig": [
+      69720.0,
+      498,
+      1
     ]
   }
 }
