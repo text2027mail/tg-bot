@@ -120,6 +120,200 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 5,
+      "hour_label": "5 AM",
+      "last_updated": "2026-12-31 04:31 IST",
+      "movies": {
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 2329606.05,
+          "sold": 16098,
+          "shows": 140,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "simhadritelugu": {
+          "name": "Simhadri (Telugu)",
+          "gross": 624849.0,
+          "sold": 4676,
+          "shows": 7,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 373376.0,
+          "sold": 2262,
+          "shows": 61,
+          "languages": [
+            "Hindi",
+            "Telugu"
+          ]
+        },
+        "panjaa": {
+          "name": "Panjaa",
+          "gross": 276775.0,
+          "sold": 1937,
+          "shows": 2,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "jumanjiopenworld": {
+          "name": "Jumanji: Open World",
+          "gross": 231439.2,
+          "sold": 1315,
+          "shows": 55,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "thagappan": {
+          "name": "Thagappan",
+          "gross": 152710.0,
+          "sold": 1055,
+          "shows": 19,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "annafrommexico": {
+          "name": "Anna from Mexico",
+          "gross": 148700.0,
+          "sold": 1477,
+          "shows": 4,
+          "languages": [
+            "Kannada"
+          ]
+        },
+        "lovebite": {
+          "name": "Love Bite",
+          "gross": 104865.2,
+          "sold": 808,
+          "shows": 15,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "kabali": {
+          "name": "Kabali",
+          "gross": 102270.0,
+          "sold": 793,
+          "shows": 4,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 90380.0,
+          "sold": 693,
+          "shows": 15,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "simhadri": {
+          "name": "Simhadri",
+          "gross": 61512.0,
+          "sold": 494,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "dada": {
+          "name": "Dada",
+          "gross": 58315.0,
+          "sold": 531,
+          "shows": 10,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "athimanoharam": {
+          "name": "Athimanoharam",
+          "gross": 33480.14,
+          "sold": 178,
+          "shows": 15,
+          "languages": [
+            "Malayalam"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 28484.0,
+          "sold": 131,
+          "shows": 15,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
+          ]
+        },
+        "sanjog": {
+          "name": "Sanjog",
+          "gross": 17250.0,
+          "sold": 23,
+          "shows": 2,
+          "languages": [
+            "Punjabi"
+          ]
+        },
+        "renduaakasalu": {
+          "name": "Rendu Aakasalu",
+          "gross": 15799.0,
+          "sold": 81,
+          "shows": 4,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "moonwalk": {
+          "name": "Moonwalk",
+          "gross": 8100.0,
+          "sold": 54,
+          "shows": 2,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "ramayana": {
+          "name": "Ramayana",
+          "gross": 3120.0,
+          "sold": 52,
+          "shows": 1,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "idupukayitham": {
+          "name": "Idupu Kayitham",
+          "gross": 3000.0,
+          "sold": 12,
+          "shows": 2,
+          "languages": [
+            "Telugu"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 0.0,
+          "sold": 0,
+          "shows": 1,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
     }
   ]
 }
