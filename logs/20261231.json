@@ -34,6 +34,40 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 2,
+      "hour_label": "2 AM",
+      "last_updated": "2026-12-31 02:29 IST",
+      "movies": {
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 4240.0,
+          "sold": 12,
+          "shows": 1,
+          "languages": [
+            "English"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 3150.0,
+          "sold": 7,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "reality": {
+          "name": "Reality",
+          "gross": 400.0,
+          "sold": 8,
+          "shows": 3,
+          "languages": [
+            "Telugu"
+          ]
+        }
+      }
     }
   ]
 }

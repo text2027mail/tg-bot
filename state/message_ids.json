@@ -1792,11 +1792,11 @@
   },
   "20261231:reality": {
     "message_id": 358,
-    "text_hash": "63efb92f21db5a7b",
+    "text_hash": "f3a3a29dc6ba6d3b",
     "stats_sig": [
       400.0,
       8,
-      2
+      3
     ]
   }
 }
