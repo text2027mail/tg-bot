@@ -1846,110 +1846,110 @@
   },
   "20261230:avengersdoomsday": {
     "message_id": 329,
-    "text_hash": "fcd216d0b8fddef5",
+    "text_hash": "00a8776947675a59",
     "stats_sig": [
-      719176.0,
-      2482,
-      112
+      2915723.0,
+      10205,
+      536
     ]
   },
   "20261230:king": {
     "message_id": 330,
-    "text_hash": "ff3031a2ba0c6015",
+    "text_hash": "0d4f2f4f2612a56b",
     "stats_sig": [
-      932600.4,
-      4789,
-      255
+      2565255.85,
+      11923,
+      836
     ]
   },
   "20261230:iranduvaanam": {
     "message_id": 331,
-    "text_hash": "28e600259444527d",
+    "text_hash": "8cf23a2ce750dc79",
     "stats_sig": [
-      2762503.77,
-      17601,
-      156
+      5862805.61,
+      33766,
+      279
     ]
   },
   "20261230:amba": {
     "message_id": 332,
-    "text_hash": "543f8318fa04f2f7",
+    "text_hash": "0b2c451c8b9d7427",
     "stats_sig": [
-      1500.0,
-      6,
-      4
+      116207.0,
+      855,
+      62
     ]
   },
   "20261230:thagappan": {
     "message_id": 333,
-    "text_hash": "0bee96282e76c2f8",
+    "text_hash": "001b373fb1c24e9a",
     "stats_sig": [
-      217300.0,
-      1721,
-      38
+      233578.95,
+      1868,
+      46
     ]
   },
   "20261230:lovebite": {
     "message_id": 334,
-    "text_hash": "3b8b2e53753e91cf",
+    "text_hash": "a3f768994310be7f",
     "stats_sig": [
-      178320.0,
-      1408,
-      18
+      186890.0,
+      1459,
+      21
     ]
   },
   "20261230:annafrommexico": {
     "message_id": 335,
-    "text_hash": "c35e4afa740fcc18",
+    "text_hash": "75e2afa833ff4e38",
     "stats_sig": [
-      148700.0,
-      1477,
-      5
+      174247.0,
+      1592,
+      16
     ]
   },
   "20261230:rebel": {
     "message_id": 336,
-    "text_hash": "c9726dddae5aa2eb",
+    "text_hash": "ee146be90d27bffc",
     "stats_sig": [
-      132450.0,
-      1099,
+      132900.0,
+      1102,
       1
     ]
   },
   "20261230:reality": {
     "message_id": 337,
-    "text_hash": "81a5971824fb98ac",
+    "text_hash": "b43d3a04c0b78b03",
     "stats_sig": [
-      126585.0,
-      882,
-      16
+      202271.0,
+      1214,
+      41
     ]
   },
   "20261230:dada": {
     "message_id": 338,
-    "text_hash": "b03926fdf6cfc8d8",
+    "text_hash": "e925529a02cc9321",
     "stats_sig": [
-      64390.0,
-      562,
-      14
+      74277.0,
+      616,
+      27
     ]
   },
   "20261230:athimanoharam": {
     "message_id": 339,
-    "text_hash": "8667216b85c72a36",
+    "text_hash": "838b5c4091be2c89",
     "stats_sig": [
-      49355.6,
-      275,
-      24
+      179102.6,
+      914,
+      61
     ]
   },
   "20261230:renduaakasalu": {
     "message_id": 340,
-    "text_hash": "41ecfc530cd14343",
+    "text_hash": "543bc7213666afc7",
     "stats_sig": [
-      20049.0,
-      95,
-      5
+      39164.0,
+      188,
+      8
     ]
   },
   "20261230:sanjog": {
@@ -1963,47 +1963,65 @@
   },
   "20261230:moonwalk": {
     "message_id": 342,
-    "text_hash": "b12206b0365b42a2",
+    "text_hash": "6ff4f6d2c0a8f682",
     "stats_sig": [
-      16170.0,
-      593,
-      6
+      20101.95,
+      632,
+      8
     ]
   },
   "20261230:idupukayitham": {
     "message_id": 343,
-    "text_hash": "8ddbdacfe4f1fc8e",
+    "text_hash": "0aa4e3b88d1e4e7f",
     "stats_sig": [
-      4200.0,
-      18,
-      2
+      5300.0,
+      22,
+      3
     ]
   },
   "20261230:ramayana": {
     "message_id": 344,
-    "text_hash": "65d0d7e78099d37e",
+    "text_hash": "763556bd3596f029",
     "stats_sig": [
-      3300.0,
-      55,
-      1
+      49999.0,
+      260,
+      6
     ]
   },
   "20261230:eetha": {
     "message_id": 345,
-    "text_hash": "2c7fad4dca0d2f69",
+    "text_hash": "0a246017bcc8972e",
     "stats_sig": [
-      22646.0,
-      141,
-      14
+      373865.0,
+      2355,
+      133
     ]
   },
   "20261230:dunepartthree": {
     "message_id": 346,
-    "text_hash": "12994c9c388368da",
+    "text_hash": "6a29d0cb03c7e470",
     "stats_sig": [
-      61483.0,
-      165,
+      726225.24,
+      2319,
+      47
+    ]
+  },
+  "20261230:hubballihunters": {
+    "message_id": 347,
+    "text_hash": "2303dadb9add0a0e",
+    "stats_sig": [
+      13577.0,
+      76,
       5
+    ]
+  },
+  "20261230:navutumbaolleyavaru": {
+    "message_id": 348,
+    "text_hash": "1da467bcbb61dd15",
+    "stats_sig": [
+      3000.0,
+      16,
+      1
     ]
   }
 }
