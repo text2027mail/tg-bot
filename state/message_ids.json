@@ -1747,11 +1747,11 @@
   },
   "20270101:jumanjiopenworld": {
     "message_id": 384,
-    "text_hash": "07ff86a796134ad1",
+    "text_hash": "f9a2bfa2f9e0caef",
     "stats_sig": [
-      400.0,
-      2,
-      3
+      5633.05,
+      41,
+      4
     ]
   },
   "20270101:superkaand": {
@@ -1761,6 +1761,24 @@
       138.5,
       1385,
       16
+    ]
+  },
+  "20270101:iranduvaanam": {
+    "message_id": 386,
+    "text_hash": "6abbc31178aad5a5",
+    "stats_sig": [
+      377107.52,
+      1941,
+      17
+    ]
+  },
+  "20270101:citizen": {
+    "message_id": 387,
+    "text_hash": "bcfee710b99900b5",
+    "stats_sig": [
+      83300.0,
+      595,
+      1
     ]
   }
 }
