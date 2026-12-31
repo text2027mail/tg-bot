@@ -35,6 +35,41 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 3,
+      "hour_label": "3 AM",
+      "last_updated": "2027-01-01 02:30 IST",
+      "movies": {
+        "doraemoncastleoftheunderseadevil": {
+          "name": "Doraemon: Castle of the Undersea Devil",
+          "gross": 792.0,
+          "sold": 8,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "jumanjiopenworld": {
+          "name": "Jumanji: Open World",
+          "gross": 400.0,
+          "sold": 2,
+          "shows": 3,
+          "languages": [
+            "English",
+            "Hindi"
+          ]
+        },
+        "superkaand": {
+          "name": "Super Kaand",
+          "gross": 138.5,
+          "sold": 1385,
+          "shows": 16,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
     }
   ]
 }
