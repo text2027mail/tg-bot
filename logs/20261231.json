@@ -124,33 +124,45 @@
     {
       "hour_24": 5,
       "hour_label": "5 AM",
-      "last_updated": "2026-12-31 04:31 IST",
+      "last_updated": "2026-12-31 05:29 IST",
       "movies": {
         "iranduvaanam": {
           "name": "Irandu Vaanam",
-          "gross": 2329606.05,
-          "sold": 16098,
-          "shows": 140,
+          "gross": 3163453.4,
+          "sold": 20857,
+          "shows": 187,
           "languages": [
             "Tamil"
           ]
         },
         "simhadritelugu": {
           "name": "Simhadri (Telugu)",
-          "gross": 624849.0,
-          "sold": 4676,
-          "shows": 7,
+          "gross": 739119.0,
+          "sold": 5639,
+          "shows": 12,
           "languages": [
             "Telugu"
           ]
         },
         "king": {
           "name": "King",
-          "gross": 373376.0,
-          "sold": 2262,
-          "shows": 61,
+          "gross": 573814.0,
+          "sold": 3297,
+          "shows": 161,
           "languages": [
             "Hindi",
+            "Telugu"
+          ]
+        },
+        "jumanjiopenworld": {
+          "name": "Jumanji: Open World",
+          "gross": 571249.5,
+          "sold": 2214,
+          "shows": 95,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
             "Telugu"
           ]
         },
@@ -160,18 +172,6 @@
           "sold": 1937,
           "shows": 2,
           "languages": [
-            "Telugu"
-          ]
-        },
-        "jumanjiopenworld": {
-          "name": "Jumanji: Open World",
-          "gross": 231439.2,
-          "sold": 1315,
-          "shows": 55,
-          "languages": [
-            "English",
-            "Hindi",
-            "Tamil",
             "Telugu"
           ]
         },
@@ -191,6 +191,18 @@
           "shows": 4,
           "languages": [
             "Kannada"
+          ]
+        },
+        "avengersdoomsday": {
+          "name": "Avengers: Doomsday",
+          "gross": 106274.0,
+          "sold": 421,
+          "shows": 32,
+          "languages": [
+            "English",
+            "Hindi",
+            "Tamil",
+            "Telugu"
           ]
         },
         "lovebite": {
@@ -213,9 +225,9 @@
         },
         "reality": {
           "name": "Reality",
-          "gross": 90380.0,
-          "sold": 693,
-          "shows": 15,
+          "gross": 95290.0,
+          "sold": 716,
+          "shows": 17,
           "languages": [
             "Telugu"
           ]
@@ -240,23 +252,21 @@
         },
         "athimanoharam": {
           "name": "Athimanoharam",
-          "gross": 33480.14,
-          "sold": 178,
-          "shows": 15,
+          "gross": 39315.14,
+          "sold": 201,
+          "shows": 17,
           "languages": [
             "Malayalam"
           ]
         },
-        "avengersdoomsday": {
-          "name": "Avengers: Doomsday",
-          "gross": 28484.0,
-          "sold": 131,
-          "shows": 15,
+        "dunepartthree": {
+          "name": "Dune: Part Three",
+          "gross": 35280.0,
+          "sold": 100,
+          "shows": 2,
           "languages": [
             "English",
-            "Hindi",
-            "Tamil",
-            "Telugu"
+            "Hindi"
           ]
         },
         "sanjog": {
@@ -266,6 +276,15 @@
           "shows": 2,
           "languages": [
             "Punjabi"
+          ]
+        },
+        "eetha": {
+          "name": "Eetha",
+          "gross": 16391.0,
+          "sold": 103,
+          "shows": 10,
+          "languages": [
+            "Hindi"
           ]
         },
         "renduaakasalu": {
@@ -288,11 +307,21 @@
         },
         "ramayana": {
           "name": "Ramayana",
-          "gross": 3120.0,
-          "sold": 52,
-          "shows": 1,
+          "gross": 5920.0,
+          "sold": 64,
+          "shows": 2,
           "languages": [
+            "Malayalam",
             "Tamil"
+          ]
+        },
+        "amba": {
+          "name": "Amba",
+          "gross": 5245.0,
+          "sold": 30,
+          "shows": 5,
+          "languages": [
+            "Gujarati"
           ]
         },
         "idupukayitham": {
@@ -302,15 +331,6 @@
           "shows": 2,
           "languages": [
             "Telugu"
-          ]
-        },
-        "amba": {
-          "name": "Amba",
-          "gross": 0.0,
-          "sold": 0,
-          "shows": 1,
-          "languages": [
-            "Gujarati"
           ]
         }
       }
