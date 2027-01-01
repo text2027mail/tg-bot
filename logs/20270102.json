@@ -41,6 +41,59 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 4,
+      "hour_label": "4 AM",
+      "last_updated": "2027-01-02 03:30 IST",
+      "movies": {
+        "iranduvaanam": {
+          "name": "Irandu Vaanam",
+          "gross": 426170.4,
+          "sold": 2148,
+          "shows": 14,
+          "languages": [
+            "Tamil"
+          ]
+        },
+        "jumanjiopenworld": {
+          "name": "Jumanji: Open World",
+          "gross": 54021.45,
+          "sold": 257,
+          "shows": 2,
+          "languages": [
+            "Hindi",
+            "Tamil"
+          ]
+        },
+        "king": {
+          "name": "King",
+          "gross": 10540.0,
+          "sold": 62,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "jhimma3": {
+          "name": "Jhimma 3",
+          "gross": 600.0,
+          "sold": 4,
+          "shows": 1,
+          "languages": [
+            "Marathi"
+          ]
+        },
+        "superkaand": {
+          "name": "Super Kaand",
+          "gross": 23.4,
+          "sold": 234,
+          "shows": 11,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
     }
   ]
 }
