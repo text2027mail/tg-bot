@@ -16,6 +16,31 @@
           ]
         }
       }
+    },
+    {
+      "hour_24": 2,
+      "hour_label": "2 AM",
+      "last_updated": "2027-01-02 01:31 IST",
+      "movies": {
+        "king": {
+          "name": "King",
+          "gross": 10540.0,
+          "sold": 62,
+          "shows": 1,
+          "languages": [
+            "Hindi"
+          ]
+        },
+        "superkaand": {
+          "name": "Super Kaand",
+          "gross": 23.4,
+          "sold": 234,
+          "shows": 7,
+          "languages": [
+            "Gujarati"
+          ]
+        }
+      }
     }
   ]
 }

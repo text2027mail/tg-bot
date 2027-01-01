@@ -1747,11 +1747,20 @@
   },
   "20270102:king": {
     "message_id": 415,
-    "text_hash": "ff4d7817e08ca98d",
+    "text_hash": "681809d988eaccc8",
     "stats_sig": [
-      9350.0,
-      55,
+      10540.0,
+      62,
       1
+    ]
+  },
+  "20270102:superkaand": {
+    "message_id": 416,
+    "text_hash": "36d36836f96af334",
+    "stats_sig": [
+      23.4,
+      234,
+      7
     ]
   }
 }
